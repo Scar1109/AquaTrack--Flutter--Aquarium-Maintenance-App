@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566999975510",
+    "project_id": "aquatrack-d45af",
+    "storage_bucket": "aquatrack-d45af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566999975510:android:5901c31f2f7490f7a51df7",
+        "android_client_info": {
+          "package_name": "com.aquatrack.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsl0i5IheQSjZSCoYPWcNH649fqXT7-5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
